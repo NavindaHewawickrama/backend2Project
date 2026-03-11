@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "0iNmtzaf2h289FOsGARWxQkcNIQlH2KPxGriJWXJ6JI=",
+  "Source": "WeatherAlert.API",
+  "BasePath": "_content/WeatherAlert.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
